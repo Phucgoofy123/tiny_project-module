@@ -13,8 +13,8 @@ This project is entirely free. You are welcome to redistribute or use these modu
 > 1. We (the authors) assume no responsibility if these modules/projects are used for illegal purposes.
 > 2. We welcome feedback from users should any of the modules/projects within **our** repository be found to contain malicious code.
 ## Update Notes
-### Modules:
+### <ins>Modules</ins>:
   - Clock module (local clock) (countdown timer)
-### Projects:
+### <ins>Projects</ins>:
   - CaiC (Convert Anything in C) (Supports length unit conversion, hexadecimal conversion)
 
