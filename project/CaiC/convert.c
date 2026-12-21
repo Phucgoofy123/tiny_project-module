@@ -1,3 +1,7 @@
+// Make By phuc (phuc773) //
+// MIT Licence //
+// This project make for "fun", if find any error, fix it and send a request to my repo //
+// thanks //
 #include <stdio.h>
 #include <limits.h>
 #include <stdlib.h>
@@ -20,6 +24,7 @@ int main(void) {
 	goto main_;
     while(1){
 		main_:
+			/* main display */
 			main_display();
 			printf("[S]Select:");
 			if(!input(&selc)){return 1;}
@@ -27,8 +32,7 @@ int main(void) {
 				clear();
 				int_display();
 				while(1){
-					
-					
+				
 					printf("[I]Int Select:");
 					if(!input(&selc2)){return 1;};
 					if(selc2 == 1){
@@ -116,9 +120,13 @@ int main(void) {
 						printf("[IP]Input Your string:");
 						if(!input1(text,sizes)){return 1;}
 						string_to_hex(text);
+					} else if (selcs[0]=='b'&&selcs[1]=='a'&&selcs[2]=='c'&&selcs[3]=='k'&&selcs[4]=='\0'){
+						clear();
+						goto main_;
 					}
 				}
 			}
 		}
     return 0;
 }
+// Did this project get any Update in future ? >>> maybe not. //

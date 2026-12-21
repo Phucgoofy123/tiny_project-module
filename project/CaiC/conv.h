@@ -1,5 +1,6 @@
 #ifndef CONV_H // Header Guard //
 #define CONV_H 
+#include <stdio.h>
 /*Length Convert*/
 /*READ: I Not add cm_to_dm because that useless[Not many people Use this]*/
 double mm_to_cm(double mm) {
@@ -42,12 +43,12 @@ double km_to_hm(double km){
 double km_to_m(double km){
     return km * 1000;
 }
-double 
+
 /*Str Convert func*/
 
 void string_to_hex(char *text){
     if (text == NULL){
-        return;
+    	return;
     }
     printf("Your Hex Text:");
     for (int i = 0 ; text[i] != '\0';i++){
