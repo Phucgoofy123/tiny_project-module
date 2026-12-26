@@ -14,12 +14,16 @@ This project is entirely free. You are welcome to redistribute or use these modu
 > 2. We welcome feedback from users should any of the modules/projects within **our** repository be found to contain malicious code.
 ## Update Notes
 ### <ins>Modules</ins>:
-  - Hex_to_str module (a simple AI-based recreation of the hexdump tool, created just for fun.)
-  - Cpu_Analyzer module (created using AI; has no practical utility.) (This module will not receive any further patches or new features.)
-
+  - add new folder -> random module
+  - add string filter module (2 modes + quick bench file)
+  - add a termination file (END.END)
 ### <ins>Projects</ins>:
   - ...
 ## Announce
   - **_[!]_** Perhaps Python will come to this repo in the future? 💭️
   - **_[!]_** Could cybersecurity tools written in Python appear in a new category?
-  - **_[...]_** We/I will not—and never will—write any more modules like hexdump or Cpu_analyzer. 
+  - **_[...]_** More languages ​​will appear (expected between now and 3 days from now)
+## Other/Member
+  - **Contributor**: phuc773
+  - **Owner**: Phucgoofy123
+  - **The collaborator position is open to everyone and is completely free of charge.**
